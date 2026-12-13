@@ -46,7 +46,7 @@ function App() {
           <h1>Niriksha<br/><span>Prasad<span className="name-dot">.</span></span></h1>
           <div className="hero-role"><span className="role-line"/> <span>ASPIRING DATA & AI PROFESSIONAL</span></div>
           <p className="hero-desc">Curious about how <b>data, intelligent systems</b> and thoughtful design can turn ideas into useful experiences.</p>
-          <div className="hero-ctas"><a className="primary-cta" href="#projects">Explore my work <MoveUpRight size={17}/></a><a className="secondary-cta" href="/resume.pdf" download="Niriksha-Prasad-Resume.pdf">Download CV <Download size={15}/></a></div>
+          <div className="hero-ctas"><a className="primary-cta" href="#projects">Explore my work <MoveUpRight size={17}/></a><a className="secondary-cta" href="/resume.pdf" download="Niriksha-Prasad-Resume.pdf">Download Resume <Download size={15}/></a></div>
           <div className="hero-meta"><span><MapPin size={13}/> MUMBAI, INDIA</span><span>PORTFOLIO / 2026</span></div>
         </div>
         <div className="hero-visual">
